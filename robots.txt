@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://johboby.github.io/lanyuejie-articles/sitemap.xml
